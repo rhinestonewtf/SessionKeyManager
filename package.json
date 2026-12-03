@@ -16,7 +16,7 @@
   },
   "keywords": [],
   "author": "zeroknots",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "scripts": {
     "clean": "rm -rf artifacts broadcast cache docs out out-optimized out-svg",
     "build": "pnpm run clean  && pnpm run compile && pnpm run bytecode",
